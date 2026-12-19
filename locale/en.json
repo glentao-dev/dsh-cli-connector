@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CLI Connector",
+    "description": "Adds a CLI Connector entry to the DSH sidebar for browsing command wrappers in ~/.dsh/bin. Inspect each wrapper and its forwarding target, run a registered read-only health check, copy a recommended command, or reveal the wrapper in the file manager. Commands can be described, grouped and given probe arguments in ~/.dsh/cli-connector.json; the public package ships no personal command registry and makes no network requests."
+  }
+}

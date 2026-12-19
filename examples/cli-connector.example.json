@@ -1,0 +1,17 @@
+{
+  "hidden": [
+    "node"
+  ],
+  "commands": {
+    "mycli": {
+      "title": "我的工具",
+      "description": "一句话说明这个 CLI 做什么。",
+      "category": "dev",
+      "entry": "%USERPROFILE%\\dsh-cli\\mycli\\main.py",
+      "usage": "mycli --help",
+      "verify": [
+        "--help"
+      ]
+    }
+  }
+}

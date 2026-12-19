@@ -1,0 +1,63 @@
+{
+  "name": "dsh-cli-connector",
+  "version": "1.0.0",
+  "description": "CLI Connector for DeepSeek Harness: lists command wrappers from ~/.dsh/bin in the sidebar, with target inspection, read-only health checks and command copy.",
+  "license": "MIT",
+  "author": "glentao-dev",
+  "type": "module",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "cli",
+    "connector"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glentao-dev/dsh-cli-connector.git"
+  },
+  "homepage": "https://github.com/glentao-dev/dsh-cli-connector#readme",
+  "bugs": {
+    "url": "https://github.com/glentao-dev/dsh-cli-connector/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "assets",
+    "examples",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check lib/registry.js && node --check lib/scan.js && node scripts/smoke.mjs",
+    "test": "node scripts/smoke.mjs",
+    "prepack": "npm run check"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
